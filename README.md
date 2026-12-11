@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=FF69B4&size=24&center=true&vCenter=true&width=700&lines=Desenvolvedora+Web;Especialista+em+WordPress;Landing+Pages+que+convertem;Front-end+com+React;Transformo+ideias+em+sites+profissionais" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=FF69B4&size=24&center=true&vCenter=true&width=700&lines=Desenvolvedora+Web;Especialista+em+WordPress;Landing+Pages+que+convertem;Front-end+com+React;Transformo+ideias+em+sites+profissionais](https://github.com/JessicaLyra/JessicaLyra/blob/main/.github/workflows/banner.svg" />
 </p>
 
 ---
